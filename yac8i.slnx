@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/SDL2-CS/">
+    <Project Path="SDL2-CS/SDL2-CS.Core.csproj" />
+  </Folder>
+  <Project Path="SDL2-CS/SDL2-CS.csproj" />
+  <Project Path="yac8i.blazorwasm.tests/yac8i.blazorwasm.tests.csproj" />
+  <Project Path="yac8i.blazorwasm/yac8i.blazorwasm.csproj" />
+  <Project Path="yac8i.gui.sdl/yac8i.gui.sdl.csproj" />
+  <Project Path="yac8i.tests/yac8i.tests.csproj" />
+  <Project Path="yac8i/yac8i.csproj" />
+</Solution>
